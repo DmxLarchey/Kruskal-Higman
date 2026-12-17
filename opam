@@ -4,7 +4,7 @@ synopsis: "Extending Coq library for manipulating Almost Full relations with Hig
 description: """
    This library formalizes additional tools for AF relations, eg quasi morphisms applied to Higman's lemma.
 """
-version: "2.2"
+version: "2.3"
 maintainer: ["Dominique Larchey-Wendling (https://github.com/DmxLarchey)"] 
 authors: "Dominique Larchey-Wendling (https://github.com/DmxLarchey)"
 license: "MPL-2.0"
